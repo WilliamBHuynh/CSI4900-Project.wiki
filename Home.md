@@ -1,1 +1,1 @@
-Welcome to the CSI4900-Project wiki!
+Welcome to the NBA Vision wiki!
