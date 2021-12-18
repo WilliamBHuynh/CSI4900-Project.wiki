@@ -3,17 +3,17 @@ Welcome to the NBA Vision wiki!
 ## Environment Setup
 Prerequisites: Git, npm, Python, Angular CLI, Django 
 
-## Create project folder
+## Create project folder and setup repository 
+In the command line, create a folder
 >mkdir <folder_name>
 
-## Navigate to folder
+Navigate to folder
 >cd <folder_name>
 
-## Initialize git
+Initialize git
 >git init
 
-### Clone project
-In a selected folder, clone the repository 
+Clone the repository 
 >git clone https://github.com/WilliamBHuynh/CSI4900-Project.git
 
 ### Angular
