@@ -37,5 +37,5 @@ Apply database migrations
 Start the server
 >python manage.py runserver
 
-Access app in the browser \
-In your preferred browser, visit `http://localhost:4200/`
+Access app in the browser
+>In your preferred browser, visit `http://localhost:4200/`
