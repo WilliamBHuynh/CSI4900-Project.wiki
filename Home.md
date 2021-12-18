@@ -3,7 +3,7 @@ Welcome to the NBA Vision wiki!
 ## Environment Setup
 Prerequisites: Git, npm, Python, Angular CLI, Django 
 
-## Create project folder and setup repository 
+### Create project folder and setup repository 
 In the command line, create a folder
 >mkdir <folder_name>
 
@@ -16,7 +16,7 @@ Initialize git
 Clone the repository 
 >git clone https://github.com/WilliamBHuynh/CSI4900-Project.git
 
-Navigate to project root
+Navigate to root directory
 >cd .\CSI4900-Project
 
 ### Angular
@@ -30,11 +30,14 @@ Compile, build and run the webapp
 >ng serve
 
 ### Python
-In the root directory, create virtual Python environment 
+Open a new command line instance and navigate to the root directory
+>cd .\CSI4900-Project
+ 
+Create the virtual Python environment 
 >python -m venv <env_name>
 
 Start the virtual environment
->.\<env_name>\Scripts\activate
+>.\\<env_name>\Scripts\activate
 
 Navigate to Django project
 >cd NbaAPI
