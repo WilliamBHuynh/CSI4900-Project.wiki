@@ -16,6 +16,9 @@ Initialize git
 Clone the repository 
 >git clone https://github.com/WilliamBHuynh/CSI4900-Project.git
 
+Navigate to project root
+>cd .\CSI4900-Project
+
 ### Angular
 In the root directory, navigate to Angular project
 >cd NBA-Vision
