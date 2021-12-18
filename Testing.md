@@ -6,5 +6,5 @@ Run all tests command
 >ng test
 
 ## Tests info
-Tests were written for all components and testable functions. \
+Tests were written to ensure each component is created successfully and its supported functions work as expected. \
 To view test files, search for `CSI4900-Project/NBA-Vision/src/**/*.spec.ts`.
