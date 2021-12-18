@@ -27,6 +27,9 @@ Start the virtual environment
 Navigate to Django project
 >cd NbaAPI
 
+Install dependencies
+>pip install -r requirements.txt
+
 Apply database migrations
 >python manage.py makemigrations NbaApp \
 >python manage.py migrate NbaApp 
