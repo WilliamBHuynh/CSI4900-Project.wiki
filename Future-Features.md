@@ -11,4 +11,4 @@ Currently we are just supporting NVDA, which is the most popular screen reader f
 A mobile version of the app that would transform the controls to be touchscreen-friendly and could help visually impaired users that do not have access to a computer or prefer using a mobile device to use the app.
 
 ## Deploy to a production environment
-Due to time constraints, we could not further troubleshoot deploying the app to a production environment. In the future, this could help reach more users as it would be easily accessible by a public link.
+Due to time constraints, we could not further troubleshoot deploying the app to a production environment. However, after the term, we plan to continue trying to deploy the app so it can be accessible publicly. 
