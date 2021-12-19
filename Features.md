@@ -12,8 +12,8 @@ Description: Displays a table listing all the team's stats of the current season
 Rationale: Another vital feature to NBA apps so users can view the standings of their favourite teams. 
 
 ## Predictions View
-Description: \
-Rationale: 
+Description: Displays a table showing the predicted winner out of two teams, also shows relevant stats needed to create the prediction\
+Rationale: An important feature when trying to create a product that provide unique insights
 
 # Accessibility 
 
