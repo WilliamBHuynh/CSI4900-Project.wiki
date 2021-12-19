@@ -13,7 +13,7 @@ Rationale: Another vital feature to NBA apps so users can view the standings of 
 
 ## Predictions View
 Description: Displays a table showing the predicted winner out of two teams, also shows relevant stats needed to create the prediction\
-Rationale: An important feature when trying to create a product that provide unique insights
+Rationale: An important feature when trying to create a product that provides unique insights and differs our app from others. 
 
 # Accessibility 
 
@@ -30,9 +30,9 @@ Description: Ability to press tab to iterate through elements on the page and sh
 Rationale: Accessibility feature for users that prefer to use keyboard navigation than a mouse.
 
 ## Zoom in and out 
-Description: \
-Rationale: 
+Description: Allows user to zoom in and out of elements on a page \
+Rationale: Zooming in and out of elements allows users with a visual impairment to adjust the screen elements to a size that they can read well. Developing zooming ourselves, rather than relying on the built-in browser, allows us to make sure that no elements will overlap eachother and makes zoom consistent across any web environment. 
 
 ## Keyboard shortcuts
-Description: \
-Rationale: 
+Description: Ability to use the app with just the keyboard, using different shortcuts \
+Rationale: A very necessary feature to make the app more accessible to those with motor disabilities. Users with motor disabilities often are not be able to use the mouse, and rely on the keyboard to use a computer. Having keyboard shortcuts ensures that these users can user our app without any discomfort. 
