@@ -1,7 +1,7 @@
 Welcome to the NBA Vision wiki!
 
 ## Environment Setup
-Prerequisites: Git, npm, Python (v. 3.8), Angular CLI, Django 
+Prerequisites: Git, npm, Python 3.8, Angular CLI, Django 
 
 ### Create project folder and setup repository 
 In the command line, create a folder
